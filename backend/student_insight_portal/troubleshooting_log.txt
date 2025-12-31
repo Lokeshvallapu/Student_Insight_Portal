@@ -1,0 +1,30 @@
+Troubleshooting:-
+
+ 1. Issue:- when I was creating new student,the API was throwing Quota Exceeded error from OpenAI.
+
+   How I solved :- 
+    I found this was happen because of free credits were finished. 
+    So instead of allowing the app to crash, 
+    I wrote a backup logic safe_generate() which automatically decides feedback based on marks. 
+    So even if OpenAI doesn’t work, the app still works smoothly without breaking.
+
+
+ 2. Issue:- when I was deleting the student, the student list numbers were jumping id's are not in serial number.
+
+   How I solved:- 
+   
+    Student id's coming from database cannot be changed, 
+    so, I replaced ID display with index + 1 in frontend.
+    now its shows the correct serial numbers even after delete, 
+    
+
+ 3. Issue:- When I tried to add a new student,
+     the record was not inserting in the frontend immediately. 
+     The student was visible only after adding another new student.
+
+    HowI solved:- 
+     This was happening because the state did not refresh after save. 
+     I fixed it by calling onSaved() + refresh bump after create/update. 
+     This forces React to re-fetch data instantly,
+     so the newly added student appears immediately, without need to add again. 
+      

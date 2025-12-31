@@ -1,0 +1,37 @@
+cd:-
+   Command is used to change directory.
+   EX:- cd backend, cd frontend
+   It is used to move inside the backend folder for running Django commands,
+   and frontend folder for running the react commands. 
+
+
+ls:-
+   Lists all the files and folders inside current directory.
+   Ex:- ls
+   It is used to verify folders like backend, frontend,venv were created correctly.
+
+
+python3 -m venv venv:-
+   Creates a virtual environment for python packages.
+  It is used to isolate backend dependencies for Django.
+
+
+source venv/bin/activate:-
+   Activates the created virtual environment.
+   After activating this,all python installs will happen inside venv.
+
+
+pip install django djangorestframework django-cors-headers python-dotenv openai
+   Installs all the required Python dependencies used in backend.
+
+
+ python manage.py runserver:-
+   It is used to run backend server.
+
+
+ npm create vite@latest:-
+   It is used to generate the frontend React project with Vite scaffolding.
+
+
+npm run dev:-
+   It is used to run the frontend server.
